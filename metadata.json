@@ -1,0 +1,7 @@
+{
+  "name": "Recycle Magic",
+  "description": "An AI-powered app that uses your camera to identify objects and provides instant recycling instructions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
